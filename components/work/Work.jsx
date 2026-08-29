@@ -65,7 +65,7 @@ const data = [
   {
     href: "https://hrs-gymme.netlify.app/",
     github: "https://github.com/HubertSleszynski/gymME",
-    category: "design",
+    category: "frontend",
     img: "/assets/work/hrs-gymme.png",
     title: "gymME",
     tech: "React | TailwindCSS",
@@ -75,8 +75,16 @@ const data = [
     github: "https://github.com/HubertSleszynski/four-logical-games",
     category: "logic",
     img: "/assets/work/hrs-four-logical-games.png",
-    title: "Logical games",
+    title: "Logical games (bachelor)",
     tech: "HTML | CSS | Javascript",
+  },
+  {
+    href: "https://cognitive-games-dun.vercel.app/",
+    github: "https://github.com/HubertSleszynski/cognitive-games",
+    category: "logic",
+    img: "/assets/work/hrs-cognitive-games-dashboard.png",
+    title: "Cognitive games (master)",
+    tech: "Next.js | TypeScript | TailwindCSS | Prisma ORM | PostgreSQL",
   },
 ];
 
