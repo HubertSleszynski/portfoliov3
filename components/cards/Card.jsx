@@ -30,7 +30,7 @@ const Card = ({
         }`}
       >
         <div className="flex flex-col h-full">
-          <div className="w-full h-[80px] xl:h-[68px] bg-white flex flex-col xl:flex-row justify-center xl:justify-between items-center px-6 md:px-[84px] rounded-tl-lg rounded-tr-lg">
+          <div className="w-full h-[80px] xl:h-[68px] bg-white flex flex-col xl:flex-row justify-center xl:justify-between items-center p-6 md:px-[84px] rounded-tl-lg rounded-tr-lg">
             <div className="flex gap-2">
               <Image
                 src="assets/journey/shape.svg"
@@ -59,7 +59,7 @@ const Card = ({
             </p>
           </div>
           {type === "skill" ? (
-            <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-9 md:gap-4 gap-8 place-items-center my-12">
+            <div className="grid flex-1 grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-9 md:gap-4 gap-8 place-items-center content-center">
               {icons &&
                 icons.map((item, index) => (
                   <div
@@ -77,7 +77,7 @@ const Card = ({
             </div>
           ) : (
             <div className="flex flex-1 justify-center xl:justify-start items-center md:py-8 md:px-16">
-              <div className="flex flex-col xl:flex-row gap-4 xl:gap-10 justify-center xl:justify-start items-center text-center xl:text-left px-4 xl:px-0">
+              <div className="flex flex-col xl:flex-row gap-4 xl:gap-10 justify-center xl:justify-start items-center text-center xl:text-left p-4 xl:p-0">
                 {type === "skill" ? (
                   <div className="w-max h-full xl:w-[300px] relative flex justify-center items-center">
                     <div className="text-5xl text-primary/90">{icon}</div>

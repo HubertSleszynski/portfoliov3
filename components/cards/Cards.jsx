@@ -146,7 +146,7 @@ const Cards = () => {
       defaultValue="experience"
       className="w-full flex flex-col items-center"
     >
-      <TabsList className="max-w-max mb-[30px]">
+      <TabsList className="max-w-max mb-[30px] sm:grid-cols-4">
         <TabsTrigger value="experience">Experience</TabsTrigger>
         <TabsTrigger value="skills">Skills</TabsTrigger>
         <TabsTrigger value="education">Education</TabsTrigger>
