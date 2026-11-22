@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Hubert Śleszyński — Full Stack Developer
 
-## Getting Started
+My personal portfolio featuring selected web applications, professional experience, and the technologies I work with. Built with Next.js and designed as a responsive, animated single-page website.
 
-First, run the development server:
+**Live portfolio:** [hrs-dev.netlify.app](https://hrs-dev.netlify.app/)  
+**GitHub:** [HubertSleszynski](https://github.com/HubertSleszynski)  
+**LinkedIn:** [Hubert Śleszyński](https://www.linkedin.com/in/hubertsleszynski/)
+
+## Featured projects
+
+### ProjectFlow
+
+A full-stack project and task management application with team workspaces, project boards, task assignment, role-based access, and a private demo workspace that can be explored without creating an account.
+
+**Stack:** Next.js, TypeScript, Express.js, Prisma, PostgreSQL (Neon), Vercel.
+
+[Live application](https://projectflow-client-three.vercel.app/) · [Source code](https://github.com/HubertSleszynski/projectflow)
+
+![ProjectFlow sign-in and demo screen](public/assets/work/projectflow.png)
+
+### Cognitive Games
+
+A full-stack application for interactive cognitive games, built with Next.js and a PostgreSQL database.
+
+**Stack:** Next.js, TypeScript, Tailwind CSS, Prisma, PostgreSQL.
+
+[Live application](https://cognitive-games-dun.vercel.app/) · [Source code](https://github.com/HubertSleszynski/cognitive-games)
+
+The portfolio also includes frontend projects such as W'Food, FitPhysique, Serene, and Zenbrew. Browse them using the **All / Frontend / Fullstack** filters on the website.
+
+## Portfolio tech stack
+
+- **Framework:** Next.js 15, React 19
+- **Styling:** Tailwind CSS 3
+- **Animations:** Framer Motion, Locomotive Scroll
+- **UI:** Radix UI tabs, Lucide and React Icons
+- **Contact form:** Formspree
+- **Hosting:** Netlify
+
+## Run locally
+
+Requirements: Node.js and Yarn (classic / v1).
 
 ```bash
-npm run dev
-# or
+yarn install --frozen-lockfile
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+For a production build:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+yarn build
+yarn start
+```
 
-## Learn More
+The Formspree contact form requires its configured form endpoint to remain active.
 
-To learn more about Next.js, take a look at the following resources:
+## Project structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+app/                  Next.js App Router pages and styles
+components/           Portfolio sections, cards, and UI components
+components/work/      Project data, categories, and project cards
+public/assets/work/   Project screenshots
+public/assets/        Other static images and icons
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Contact
 
-## Deploy on Vercel
+- [Portfolio](https://hrs-dev.netlify.app/)
+- [GitHub](https://github.com/HubertSleszynski)
+- [LinkedIn](https://www.linkedin.com/in/hubertsleszynski/)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

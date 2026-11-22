@@ -37,19 +37,19 @@ const journey = [
     type: "experience",
     company: "Rhapsody",
     logoUrl: "/assets/journey/experience/rhapsodymedia.svg",
-    position: "Junior Frontend Developer",
+    position: "Frontend Developer",
     duration: "Sep 2024 - Present",
     description:
-      "I am working with the Ceros SDK, as well as developing eCommerce solutions on the Shopify platform. Additionally, I created dynamic and responsive websites using React and Next.js, ensuring high performance and seamless user experiences.",
+      "I work with the Ceros SDK and build e-commerce experiences on Shopify. I also develop responsive web interfaces with React and Next.js, with a focus on performance and usability.",
   },
   {
     type: "experience",
     company: "Inn-Tek",
     logoUrl: "/assets/journey/experience/inntek.png",
-    position: "Intern",
+    position: "Junior Full Stack Developer",
     duration: "Mar 2023 - Mar 2024",
     description:
-      "I was responsible for developing web applications, maintaining and optimizing existing projects, and creating APIs. My role also involved building and testing modules, as well as performing thorough software testing to ensure high-quality performance.",
+      "I developed and maintained web applications, implemented APIs, improved existing features, and built and tested application modules. I also worked on software testing and ongoing code improvements.",
   },
   {
     type: "skill",

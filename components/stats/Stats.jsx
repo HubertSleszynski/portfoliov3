@@ -5,7 +5,7 @@ const statsData = [
   {
     endCountNum: 3,
     endCountText: "+",
-    text: "Yrs. of Experience",
+    text: "Years of Experience",
   },
   {
     endCountNum: 60,

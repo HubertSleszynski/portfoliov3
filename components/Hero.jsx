@@ -17,13 +17,13 @@ const Hero = () => {
             <TypeAnimation
               preRenderFirstString={true}
               sequence={[
-                "Websites",
-                2000,
-                "Apps",
+                "Web Apps",
                 2000,
                 "Platforms",
                 2000,
-                "Solutions",
+                "APIs",
+                2000,
+                "Products",
                 2000,
               ]}
               speed={50}
@@ -34,18 +34,16 @@ const Hero = () => {
             />
           </h1>
           <p className="lead max-w-[476px] mb-7">
-            I am a skilled frontend developer, dedicated to crafting seamless
-            digital experiences.
+            I am a full stack developer building thoughtful interfaces,
+            reliable APIs, and web applications that work end to end.
           </p>
           <div className="flex gap-4">
             <ScrollLink to="contact" smooth>
               <button className="btn btn-accent mb-8">Contact me</button>
             </ScrollLink>
-            <button className="btn btn-primary mb-8">
-              <a download href="/assets/about/Hubert_Sleszynski_CV.pdf">
-                Download CV
-              </a>
-            </button>
+            <ScrollLink to="work" smooth>
+              <button className="btn btn-primary mb-8">View projects</button>
+            </ScrollLink>
           </div>
           <Stats />
         </div>

@@ -4,22 +4,22 @@ const services = [
   {
     icon: "/assets/services/icon-1.svg",
     title: "UI UX Design",
-    description: "Designing compelling engaging user experience.",
+    description: "Designing clear, accessible interfaces and intuitive user experiences.",
   },
   {
     icon: "/assets/services/icon-2.svg",
-    title: "Web Development",
-    description: "Developing robust, scalable websites for all devices.",
+    title: "Full Stack Development",
+    description: "Building web applications across the frontend, APIs, and databases.",
   },
   {
     icon: "/assets/services/icon-3.svg",
     title: "E-commerce Solutions",
-    description: "Building secure, user friendly online stores to drive sales.",
+    description: "Developing tailored Shopify storefronts and e-commerce experiences.",
   },
   {
     icon: "/assets/services/icon-4.svg",
-    title: "Care & Support",
-    description: "Providing updates, security and support for performace.",
+    title: "Performance & Support",
+    description: "Improving performance, reliability, and maintainability over time.",
   },
 ];
 

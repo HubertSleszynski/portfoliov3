@@ -13,8 +13,16 @@ const bebasNeue = Bebas_Neue({
 });
 
 export const metadata = {
-  title: "Hubert Sleszynski - Portfolio",
-  description: "My portfolio webpage",
+  title: "Hubert Śleszyński | Full Stack Developer",
+  description:
+    "Portfolio of Hubert Śleszyński, a full-stack developer working with React, Next.js, TypeScript, Node.js, Express, and PostgreSQL.",
+  metadataBase: new URL("https://hrs-dev.netlify.app"),
+  openGraph: {
+    title: "Hubert Śleszyński | Full Stack Developer",
+    description: "Full-stack web applications, selected projects, and experience.",
+    url: "https://hrs-dev.netlify.app/",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {

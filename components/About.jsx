@@ -53,16 +53,14 @@ const About = () => {
           <div className="text-center xl:text-left w-full xl:w-[50%] mx-auto xl:mx-0 flex flex-col gap-6">
             <div>
               <AnimatedText text="My name is Hubert" textStyle="h2 mb-2" />
-              <p className="text-lg">Frontend Developer & Designer</p>
+              <p className="text-lg">Full Stack Developer</p>
             </div>
             <p className="max-w-[680px] mx-auto xl:mx-0 mb-2">
-              I create visually stunning and functional websites using modern
-              frontend technologies and design principles. With a focus on
-              user-centric design, I ensure every project is not only
-              aesthetically pleasing but also intuitive and easy to navigate.
-              Explore my work to see how I combine creativity with technical
-              skills to deliver exceptional digital experiences that engage
-              users and drive results.
+              I build web applications from the interface to the database. My
+              work combines React and Next.js on the frontend with Node.js,
+              Express, and PostgreSQL on the backend. I enjoy creating clear,
+              responsive interfaces, designing practical APIs, and delivering
+              features that are reliable, maintainable, and easy to use.
             </p>
             <div className="flex flex-col gap-8 lg:flex-row lg:flex-wrap items-center max-w-max mx-auto xl:mx-0">
               <div className="max-w-max">
