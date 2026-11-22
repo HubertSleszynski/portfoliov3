@@ -40,7 +40,7 @@ const journey = [
     position: "Frontend Developer",
     duration: "Sep 2024 - Present",
     description:
-      "I work with the Ceros SDK and build e-commerce experiences on Shopify. I also develop responsive web interfaces with React and Next.js, with a focus on performance and usability.",
+      "Working with the Ceros SDK and building e-commerce experiences on Shopify, while developing responsive web interfaces in React and Next.js focused on performance and usability.",
   },
   {
     type: "experience",
@@ -49,7 +49,7 @@ const journey = [
     position: "Junior Full Stack Developer",
     duration: "Mar 2023 - Mar 2024",
     description:
-      "I developed and maintained web applications, implemented APIs, improved existing features, and built and tested application modules. I also worked on software testing and ongoing code improvements.",
+      "Developed and maintained web applications, implementing APIs, enhancing existing features, and building modular components with a focus on software testing and continuous code improvement.",
   },
   {
     type: "skill",
@@ -109,7 +109,7 @@ const journey = [
     qualification: "Master's degree",
     duration: "Mar 2025 - Jun 2026",
     description:
-      "I pursued a Master's degree in Computer Science, focusing on advanced topics such as system architecture, data analysis, and machine learning. This allowed me to enhance my skills in designing complex systems and analyzing large datasets.",
+      "Focused on system architecture, data analysis, and machine learning during my Master's in Computer Science, honing my ability to design complex systems and work with large datasets.",
   },
   {
     type: "education",
@@ -118,7 +118,7 @@ const journey = [
     qualification: "Bachelor's degree",
     duration: "Oct 2020 - Feb 2024",
     description:
-      "I completed my Bachelor's degree in Computer Science, where I developed a strong foundation in programming, algorithms, and software development. During this time, I gained hands-on experience in various technologies and problem-solving techniques.",
+      "Built a strong foundation in programming, algorithms, and software development through a Bachelor's in Computer Science, emphasizing hands-on problem-solving.",
   },
   {
     type: "certifications",
@@ -127,7 +127,7 @@ const journey = [
     course: "Shopify Development Fundamentals",
     duration: "Feb 2025",
     description:
-      "I obtained the Shopify Development Fundamentals certification, which provided me with a solid understanding of building and customizing eCommerce stores on the Shopify platform. This certification enhanced my skills in developing themes, integrating apps, and optimizing the Shopify user experience.",
+      "Certified in Shopify Development Fundamentals, covering store setup, theme customization, app integration, and UX optimization.",
   },
   {
     type: "certifications",
@@ -136,7 +136,7 @@ const journey = [
     course: "EnglishScore",
     duration: "Mar 2024",
     description:
-      "I earned an English language certification that significantly enhanced my ability to communicate effectively in both written and spoken forms. This achievement has increased my confidence in using English in professional and everyday settings.",
+      "Earned an English language certification, strengthening written and spoken communication and boosting confidence in professional and daily interactions.",
   },
 ];
 
