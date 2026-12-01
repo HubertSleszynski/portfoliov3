@@ -12,6 +12,7 @@ import {
   FaFigma,
   FaNpm,
   FaYarn,
+  FaDocker 
 } from "react-icons/fa";
 import {
   SiTailwindcss,
@@ -25,9 +26,8 @@ import {
   SiPrisma  
 } from "react-icons/si";
 import {
-  BiLogoNetlify,
   BiLogoVisualStudio,
-  BiLogoFirebase,
+  BiLogoFirebase
 } from "react-icons/bi";
 
 import Card from "./Card";
@@ -38,7 +38,7 @@ const journey = [
     company: "Rhapsody",
     logoUrl: "/assets/journey/experience/rhapsodymedia.svg",
     position: "Frontend Developer",
-    duration: "Sep 2024 - Present",
+    duration: "Sep 2024 - Nov 2026",
     description:
       "Working with the Ceros SDK and building e-commerce experiences on Shopify, while developing responsive web interfaces in React and Next.js focused on performance and usability.",
   },
@@ -78,6 +78,7 @@ const journey = [
       { icon: <SiExpress  />, label: "Express.js" },
       { icon: <SiPostgresql />, label: "PostgreSQL" },
       { icon: <SiPrisma  />, label: "Prisma" },
+      { icon: <BiLogoFirebase />, label: "Firebase" },
     ],
     duration: "",
     description:
@@ -94,7 +95,7 @@ const journey = [
       { icon: <SiVite />, label: "Vite" },
       { icon: <FaNpm />, label: "Npm" },
       { icon: <FaYarn />, label: "Yarn" },
-      { icon: <BiLogoFirebase />, label: "Firebase" },
+      { icon: <FaDocker />, label: "Docker" },
       { icon: <FaFigma />, label: "Figma" },
       { icon: <SiPostman />, label: "Postman" },
     ],
