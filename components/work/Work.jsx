@@ -16,6 +16,14 @@ const data = [
     imageFit: "contain",
   },
   {
+    href: "https://gatherly-xi-eight.vercel.app/",
+    github: "https://github.com/HubertSleszynski/gatherly",
+    category: "fullstack",
+    img: "/assets/work/gatherly.webp",
+    title: "Gatherly",
+    tech: "Next.js | TypeScript | Prisma | PostgreSQL",
+  },
+  {
     href: "https://cognitive-games-dun.vercel.app/",
     github: "https://github.com/HubertSleszynski/cognitive-games",
     category: "fullstack",

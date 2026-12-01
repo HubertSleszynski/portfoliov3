@@ -18,6 +18,16 @@ A full-stack project and task management application with team workspaces, proje
 
 ![ProjectFlow sign-in and demo screen](public/assets/work/projectflow.png)
 
+### Gatherly
+
+A full-stack event discovery and booking platform with user accounts, event reservations, transactional ticket availability, an organizer dashboard, and attendee management.
+
+**Stack:** Next.js, TypeScript, Prisma, PostgreSQL (Neon), Vercel.
+
+[Live application](https://gatherly-xi-eight.vercel.app/) · [Source code](https://github.com/HubertSleszynski/gatherly)
+
+![Gatherly homepage](public/assets/work/gatherly.webp)
+
 ### Cognitive Games
 
 A full-stack application for interactive cognitive games, built with Next.js and a PostgreSQL database.
