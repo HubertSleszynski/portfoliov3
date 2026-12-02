@@ -7,21 +7,11 @@ import WorkItem from "./Workitem";
 
 const data = [
   {
-    href: "https://projectflow-client-three.vercel.app/",
-    github: "https://github.com/HubertSleszynski/projectflow",
-    category: "fullstack",
-    img: "/assets/work/projectflow.png",
-    title: "ProjectFlow",
-    tech: "Next.js | TypeScript | Tailwind CSS | Express | Prisma | PostgreSQL",
-    imageFit: "contain",
-  },
-  {
-    href: "https://gatherly-xi-eight.vercel.app/",
-    github: "https://github.com/HubertSleszynski/gatherly",
-    category: "fullstack",
-    img: "/assets/work/gatherly.webp",
-    title: "Gatherly",
-    tech: "Next.js | TypeScript | Prisma | PostgreSQL",
+    href: "https://www.rhapsodymedia.com/",
+    category: "commercial",
+    img: "/assets/work/commercial-rhapsody.png",
+    title: "Rhapsody Media",
+    tech: "Agency Website",
   },
   {
     href: "https://view.ceros.com/rhapsody/paper-pirates-game/p/1",
@@ -29,14 +19,6 @@ const data = [
     img: "/assets/work/commercial-paperpirates.png",
     title: "Paper Pirates",
     tech: "Browser Game",
-  },
-  
-  {
-    href: "https://www.rhapsodymedia.com/",
-    category: "commercial",
-    img: "/assets/work/commercial-rhapsody.png",
-    title: "Rhapsody Media",
-    tech: "Agency Website",
   },
   {
     href: "https://view.ceros.com/rhapsody/jdlandingpage/p/1",
@@ -79,6 +61,31 @@ const data = [
     img: "/assets/work/commercial-johndeere-drawing.png",
     title: "Drawing Bird Game",
     tech: "Kids Game",
+  },
+  {
+    href: "https://projectflow-client-three.vercel.app/",
+    github: "https://github.com/HubertSleszynski/projectflow",
+    category: "fullstack",
+    img: "/assets/work/projectflow.png",
+    title: "ProjectFlow",
+    tech: "Next.js | TypeScript | Tailwind CSS | Express | Prisma | PostgreSQL",
+    imageFit: "contain",
+  },
+  {
+    href: "https://gatherly-xi-eight.vercel.app/",
+    github: "https://github.com/HubertSleszynski/gatherly",
+    category: "fullstack",
+    img: "/assets/work/gatherly.webp",
+    title: "Gatherly",
+    tech: "Next.js | TypeScript | Prisma | PostgreSQL",
+  },
+  {
+    href: "https://cognitive-games-dun.vercel.app/",
+    github: "https://github.com/HubertSleszynski/cognitive-games",
+    category: "fullstack",
+    img: "/assets/work/hrs-cognitive-games-dashboard.png",
+    title: "Cognitive Games",
+    tech: "Next.js | TypeScript | Tailwind CSS | Prisma | PostgreSQL",
   },
   {
     href: "https://hrs-wfood2024.netlify.app/",
@@ -143,14 +150,6 @@ const data = [
     img: "/assets/work/hrs-gymme.png",
     title: "gymME",
     tech: "React | Tailwind CSS",
-  },
-  {
-    href: "https://cognitive-games-dun.vercel.app/",
-    github: "https://github.com/HubertSleszynski/cognitive-games",
-    category: "fullstack",
-    img: "/assets/work/hrs-cognitive-games-dashboard.png",
-    title: "Cognitive Games",
-    tech: "Next.js | TypeScript | Tailwind CSS | Prisma | PostgreSQL",
   },
 ];
 
