@@ -1,9 +1,12 @@
 import Image from "next/image";
 import { Badge } from "../ui/badge";
 import Link from "next/link";
-import { FaGithub } from "react-icons/fa";
+import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const WorkItem = ({ href, category, img, title, tech, github, imageFit }) => {
+  const linkHref = github || href;
+  const isGithubLink = Boolean(github);
+
   return (
     <>
       <Link href={href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${title} live demo`}>
@@ -27,13 +30,13 @@ const WorkItem = ({ href, category, img, title, tech, github, imageFit }) => {
           <p className="max-w-[660px] text-base text-primary/60 my-2">{tech}</p>
         </div>
         <Link
-          href={github}
+          href={linkHref}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`View ${title} source code on GitHub`}
+          aria-label={isGithubLink ? `View ${title} source code on GitHub` : `Open ${title} live project`}
           className="bg-accent text-white w-[48px] h-[48px] flex justify-center items-center rounded-full"
         >
-          <FaGithub className="text-2xl" />
+          {isGithubLink ? <FaGithub className="text-2xl" /> : <FaExternalLinkAlt className="text-xl" />}
         </Link>
       </div>
     </>

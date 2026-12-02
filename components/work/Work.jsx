@@ -24,12 +24,61 @@ const data = [
     tech: "Next.js | TypeScript | Prisma | PostgreSQL",
   },
   {
-    href: "https://cognitive-games-dun.vercel.app/",
-    github: "https://github.com/HubertSleszynski/cognitive-games",
-    category: "fullstack",
-    img: "/assets/work/hrs-cognitive-games-dashboard.png",
-    title: "Cognitive Games",
-    tech: "Next.js | TypeScript | Tailwind CSS | Prisma | PostgreSQL",
+    href: "https://view.ceros.com/rhapsody/paper-pirates-game/p/1",
+    category: "commercial",
+    img: "/assets/work/commercial-paperpirates.png",
+    title: "Paper Pirates",
+    tech: "Browser Game",
+  },
+  
+  {
+    href: "https://www.rhapsodymedia.com/",
+    category: "commercial",
+    img: "/assets/work/commercial-rhapsody.png",
+    title: "Rhapsody Media",
+    tech: "Agency Website",
+  },
+  {
+    href: "https://view.ceros.com/rhapsody/jdlandingpage/p/1",
+    category: "commercial",
+    img: "/assets/work/commercial-john-deere.png",
+    title: "John Deere Training Catalogue",
+    tech: "Multilingual Training Platform",
+  },
+  {
+    href: "https://www.zoetispets.com/en-gb/dog-healthcare/arthritis/knowledge-builder/",
+    category: "commercial",
+    img: "/assets/work/commercial-zoetis.png",
+    title: "Zoetis Knowledge Builder",
+    tech: "Interactive Learning Content",
+  },
+  {
+    href: "https://www.cushmanwakefield.com/en/insights/office-fit-out-cost-guide",
+    category: "commercial",
+    img: "/assets/work/commercial-cushman.png",
+    title: "Cushman & Wakefield Cost Guide",
+    tech: "Interactive Report",
+  },
+  {
+    href: "https://interactive.paychex.com/employeriq/p/1",
+    category: "commercial",
+    img: "/assets/work/commercial-paychex.png",
+    title: "Paychex Employer IQ",
+    tech: "Interactive Quiz",
+  },
+  {
+    href: "https://strategybusiness.pwc.com/reinventing-our-food-system/p/1",
+    category: "commercial",
+    img: "/assets/work/commercial-strategybusiness.png",
+    title: "Food for Thought",
+    tech: "Interactive Storytelling",
+  },
+  {
+    href: "https://view.ceros.com/rhapsody/drawing-bird-game-eng-5c546bc2/p/1",
+    category: "commercial",
+    img: "/assets/work/commercial-johndeere-drawing.png",
+    title: "Drawing Bird Game",
+    tech: "Kids Game",
   },
   {
     href: "https://hrs-wfood2024.netlify.app/",
@@ -96,12 +145,12 @@ const data = [
     tech: "React | Tailwind CSS",
   },
   {
-    href: "https://hubertsleszynski.github.io/four-logical-games/",
-    github: "https://github.com/HubertSleszynski/four-logical-games",
-    category: "frontend",
-    img: "/assets/work/hrs-four-logical-games.png",
-    title: "Logical Games",
-    tech: "HTML | CSS | JavaScript",
+    href: "https://cognitive-games-dun.vercel.app/",
+    github: "https://github.com/HubertSleszynski/cognitive-games",
+    category: "fullstack",
+    img: "/assets/work/hrs-cognitive-games-dashboard.png",
+    title: "Cognitive Games",
+    tech: "Next.js | TypeScript | Tailwind CSS | Prisma | PostgreSQL",
   },
 ];
 
@@ -113,6 +162,7 @@ const Work = () => {
     { value: "all", label: "All" },
     { value: "frontend", label: "Frontend" },
     { value: "fullstack", label: "Fullstack" },
+    { value: "commercial", label: "Commercial" },
   ];
 
   const filteredWork =
@@ -134,7 +184,7 @@ const Work = () => {
               text="My Latest Work"
               textStyle="h2 mb-[30px] xl:mb-0"
             />
-            <TabsList className="w-full sm:w-auto h-full mb-[30px] grid-cols-3 gap-1 sm:gap-4">
+            <TabsList className="w-full sm:w-auto h-full mb-[30px] grid-cols-4 gap-1 sm:gap-4">
               {tabData.map((item, index) => (
                 <TabsTrigger
                   key={index}
