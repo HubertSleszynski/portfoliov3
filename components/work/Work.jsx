@@ -159,9 +159,9 @@ const Work = () => {
 
   const tabData = [
     { value: "all", label: "All" },
+    { value: "commercial", label: "Commercial" },
     { value: "frontend", label: "Frontend" },
     { value: "fullstack", label: "Fullstack" },
-    { value: "commercial", label: "Commercial" },
   ];
 
   const filteredWork =
