@@ -1,3 +1,4 @@
+import Script from "next/script";
 import { Inter, Bebas_Neue } from "next/font/google";
 import "./globals.css";
 
@@ -29,8 +30,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`antialiased ${inter.variable} ${bebasNeue.variable}`}>
-        {children}
-      </body>
+  {children}
+
+  <Script
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    strategy="afterInteractive"
+    data-cf-beacon='{"token":"49f76bff8a064199ace31196f629cbb8"}'
+  />
+</body>
     </html>
   );
 }
